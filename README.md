@@ -80,8 +80,8 @@ Shrapnel Mini Player & Recorder is a standalone application with its own interfa
 ## Development
 
 Shrapnel Mini Player & Recorder is an independent software project focused on media playback, screen capture and recording performance.
-<img width="1611" height="985" alt="Screenshot 2026-12-07 082716" src="https://github.com/user-attachments/assets/bd802395-9449-4805-8402-8f9da922df81" />
-<img width="1602" height="983" alt="Screenshot 2026-12-07 082722" src="https://github.com/user-attachments/assets/9a9b8823-1bec-43d0-b715-0e59db5a2bc4" />
+<img width="1600" height="980" alt="Screenshot 2026-12-07 221612" src="https://github.com/user-attachments/assets/143ddbf3-d781-4ba1-8f0a-605a140a6899" />
+<img width="1612" height="990" alt="Screenshot 2026-12-07 221606" src="https://github.com/user-attachments/assets/0eee9f4b-c900-4b11-8b17-4e63a66978e5" />
 
 **Shrapnel Mini Player & Recorder**
 
